@@ -1,0 +1,14 @@
+{
+  "name": "one-place",
+  "displayName": "One Place",
+  "version": "1.0.0",
+  "description": "Search homes for sale and long-term rent across Europe, including by what the listing photos show, and see the results as cards with photos.",
+  "icon": "./logo.png",
+  "author": {
+    "name": "One Place",
+    "url": "https://one-place.com"
+  },
+  "homepage": "https://one-place.com/en/claude",
+  "privacyPolicyUrl": "https://one-place.com/en/privacy#ai-assistants",
+  "license": "MIT"
+}

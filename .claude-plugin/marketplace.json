@@ -1,0 +1,15 @@
+{
+  "name": "one-place",
+  "owner": {
+    "name": "One Place",
+    "url": "https://one-place.com"
+  },
+  "description": "The One Place plugin for Claude: search homes for sale and long-term rent across Europe.",
+  "plugins": [
+    {
+      "name": "one-place",
+      "source": "./",
+      "description": "Search homes for sale and long-term rent across Europe, including by what the listing photos show, and see the results as cards with photos."
+    }
+  ]
+}

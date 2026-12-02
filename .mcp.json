@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "one-place": {
+      "type": "http",
+      "url": "https://api.one-place.com/mcp"
+    }
+  }
+}
